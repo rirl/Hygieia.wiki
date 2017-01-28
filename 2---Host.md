@@ -1,1 +1,1 @@
-**Windows 10** (1511) Professional: 32 gB RAM with a recent [i7 Processor](https://ark.intel.com/products/97185/Intel-Core-i7-7700HQ-Processor-6M-Cache-up-to-3_80-GHz). 
+**Windows 10** Professional: 32 gB RAM with a recent [i7 Processor](https://ark.intel.com/products/97185/Intel-Core-i7-7700HQ-Processor-6M-Cache-up-to-3_80-GHz). 
