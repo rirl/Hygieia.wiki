@@ -7,7 +7,7 @@ The pages in this part of my wiki contains a running set of entries related to m
 3. To produce an automated set of scripts that can be used to replicate the setup and tuning.
 
 **Basics: Lab Architecture**
-* [VirtualBox](https://www.virtualbox.org/) based VM for Hygieia and GIT repository.
+* [VirtualBox](https://www.virtualbox.org/) based VM for Hygieia and GIT.
 * Hygieia: [Fedora Workstation 25 (64)](https://getfedora.org/en/workstation/) 
 
             8 gB RAM; 
@@ -16,9 +16,7 @@ The pages in this part of my wiki contains a running set of entries related to m
 
             60 gB TOTAL.
 
-* GIT:     [GITLab CE](https://gitlab.com/gitlab-org/gitlab-ce)
-
-           [CentOS 7 (64)](https://www.centos.org/) 
+* GIT:     [GITLab CE](https://gitlab.com/gitlab-org/gitlab-ce) on [CentOS 7 (64)](https://www.centos.org/)
 
            8 gB RAM;
 
