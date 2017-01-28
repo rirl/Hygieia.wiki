@@ -17,4 +17,5 @@ The pages in this part of my wiki contains a running set of entries related to m
            8 gB RAM; 100 gB TOTAL. 
           
 **Physical Capacity and other DevOps Lab Systems**
-   [Host System](http://www.dell.com/en-us/shop/productdetails/alienware-17-laptop/dkcwkblg44s) 
+  
+     Host: Alien 17 with 32 gB RAM with recent [i7 Processor](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-7700HQ+%40+2.80GHz&id=2906)
