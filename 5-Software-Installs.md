@@ -2,3 +2,4 @@
 1. Java 1.8 Open JDK [Here](https://developer.fedoraproject.org/tech/languages/java/java-installation.html)
 2. Maven [Here](https://developer.fedoraproject.org/tech/languages/java/java-build-tools-installation.html)  
 3. MongoDB [Standard](https://docs.mongodb.com/master/tutorial/install-mongodb-on-red-hat/)
+4. MongoDB Fedora (using yum not dnf) [Here](http://www.tecmint.com/install-mongodb-on-rhel-centos-fedora-ubuntu-debian/)
